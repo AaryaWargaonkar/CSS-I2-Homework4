@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+  <head>
+    <title>Title</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS v5.3.8 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+
+  <body>
+    <header>
+      <div class="container-fluid px-0">
+        <nav class="navbar navbar-expand-sm navbar-dark bg-dark text-light">
+          <div class="container">
+            <img
+              src="https://img.freepik.com/free-vector/bird-colorful-logo-gradient-vector_343694-1365.jpg?semt=ais_hybrid&w=740&q=80"
+              class="img-fluid rounded-circle"
+              alt=""
+              height="80px"
+              width="80px"
+            />
+
+            <button
+              class="navbar-toggler d-lg-none"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapsibleNavId"
+              aria-controls="collapsibleNavId"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="collapsibleNavId">
+              <ul class="navbar-nav me-auto mt-2 mt-lg-0">
+                <li class="nav-item">
+                  <a
+                    class="nav-link "
+                    href="index.html"
+                    aria-current="page"
+                    >Home <span class="visually-hidden">(current)</span></a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="product.html">Products</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="details.html">Product Details</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="about.html">About us</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link active" href="contact.html">Contact us</a>
+                </li>
+              </ul>
+              <form class="d-flex my-2 my-lg-0">
+                <a
+                  name=""
+                  id=""
+                  class="btn btn-primary"
+                  href="register.html"
+                  role="button"
+                  >Register</a
+                >
+              </form>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <h2 style="text-align: center; margin: 10px">Contact Us</h2>
+      <div class="container text-center border my-4 col-6 shadow">
+        <form>
+          <div class="form-floating mb-3 my-3">
+            <input
+              type="text"
+              class="form-control"
+              name="formId1"
+              id="formId1"
+              placeholder=""
+            />
+            <label for="formId1">Name</label>
+          </div>
+          <div class="form-floating mb-3">
+            <input
+              type="email"
+              class="form-control"
+              name="formId1"
+              id="formId1"
+              placeholder=""
+            />
+            <label for="formId1">Email</label>
+          </div>
+          <div class="form-floating mb-3">
+            <input
+              type="tel"
+              class="form-control"
+              name="formId1"
+              id="formId1"
+              placeholder=""
+            />
+            <label for="formId1">Phone</label>
+          </div>
+          <div class="form-floating mb-3">
+            <input
+              type="textarea"
+              class="form-control"
+              name="formId1"
+              id="formId1"
+              placeholder=""
+            />
+            <label for="formId1">Message</label>
+          </div>
+
+          <div class="container my-3">
+            <button type="submit" class="btn btn-primary">Submit</button>
+          </div>
+        </form>
+      </div>
+      <div class="container text-center">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60283.88954245169!2d72.75235422494852!3d19.20642000847472!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b18d5f8e958f%3A0xf28121344bb71e47!2sZudio%20-%20Yashprabha%20Chs%2C%20Mumbai!5e0!3m2!1sen!2sin!4v1776337447226!5m2!1sen!2sin"
+          width="600"
+          height="450"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </main>
+    <div class="container py-4">
+      <nav aria-label="Page navigation">
+        <ul class="pagination">
+          <li class="page-item disabled">
+            <a class="page-link" href="#" aria-label="Previous">
+              <span aria-hidden="true">&laquo;</span>
+            </a>
+          </li>
+          <li class="page-item " aria-current="page">
+            <a class="page-link" href="index.html">1</a>
+          </li>
+          <li class="page-item ">
+            <a class="page-link" href="product.html">2</a>
+          </li>
+          <li class="page-item">
+            <a class="page-link" href="details.html">3</a>
+          </li>
+          <li class="page-item ">
+            <a class="page-link" href="about.html">4</a>
+          </li>
+          <li class="page-item active">
+            <a class="page-link" href="contact.html" aria-label="Next">
+              <span aria-hidden="true">&raquo;</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <footer>
+      <div class="container-fluid text-center bg-dark py-4 px-0 text-light">
+        &copy; 2026 Online store. All Rights Reserved
+      </div>
+    </footer>
+    <!-- Bootstrap JavaScript Bundle (includes Popper) -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
